@@ -1,4 +1,4 @@
-const CACHE = 'umeapp-v16';
+const CACHE = 'umeapp-v17';
 const CORE = [
   './', './index.html', './mapa.html', './bomberos.html', './cartelera.html', './gas.html', './umeblog.html',
   './acceso.js', './assets/oms.min.js',
